@@ -5,7 +5,7 @@ window.SATILAN=["D-6","B1-1"];
 // Kaporası alınanlar: satışta görünmez, "Kaporası alındı" yazar.
 window.KAPORA=["B1-4"];
 // Salonla oturma odası birleşik (true) ya da ayrı oda (false). Kullanıcı bildirdikçe eklenir; listede olmayan blokta bilgi yazılmaz.
-window.SALON={"A2":true,"B1":true,"B1-3":false,"B1-5":false,"B1-6":false,"B2":true,"B2-3":false,"B2-4":false,"B2-5":false,"B2-6":false,"C1":true,"C1-3":false,"C1-5":false,"C1-4":null,"C1-6":null,"C2":true,"C2-3":false,"C2-4":false,"C2-5":false,"C2-6":false};
+window.SALON={"A2":true,"B1":true,"B2":true,"C1":true,"C2":true,"B1-1":false,"B1-2":false,"B1-3":false,"B1-5":false,"B1-6":null,"B2-1":false,"B2-2":false,"B2-3":false,"B2-4":false,"B2-5":false,"B2-6":false,"C2-1":false,"C2-2":false,"C2-3":false,"C2-4":false,"C2-5":false,"C2-6":false,"C1-1":false,"C1-2":false,"C1-3":false,"C1-5":false};
 window.WHATSAPP="905393002407";
 // Codex filmi hazır olunca: "video/koru-film.mp4"
 window.FILM="video/koru-film.mp4";
@@ -24,7 +24,7 @@ window.FOTO={"B1-4":[["Antre",["5841","5843","5845"]],["Salon",["5067","5063","5
 window.ORNEK={"B1-4":"3+1 örnek daire"};
 // Kullanıcının teyit ettiği balkon yönleri
 // A2: tek numara orman, çift numara site içi (fotoğraf 7252 ve 7283)
-window.BALKON={A1:"şehir yönünde",B1:"şehir yönünde",C2:"hemen bitişikteki Kent Ormanı yönünde"};
+window.BALKON={A1:"şehir yönünde",A2:"D blok yönünde",B1:"şehir yönünde",B2:"site girişi yönünde",C1:"site girişi yönünde",C2:"hemen bitişikteki Kent Ormanı yönünde"};
 window.DAIRE={"A1-1":{"kat":1,"satista":false,"tip":"3+1"},
 "A1-2":{"kat":1,"satista":false,"tip":"3+1"},
 "A1-3":{"kat":2,"satista":false,"tip":"3+1"},
