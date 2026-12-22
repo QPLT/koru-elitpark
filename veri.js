@@ -1,13 +1,14 @@
 // Koru Elitpark daire verisi. Fiyat bilerek yazılmadı; fiyat WhatsApp üzerinden verilir.
 // Satılan daireleri buraya yazın. Örnek: ["B1-3","D-10"]
-window.SATILAN=[];
+window.SATILAN=["A1-1","A1-2","A1-3","A1-4","A1-5","A1-6","A1-7","A1-8","A1-9","A1-10"];
 window.WHATSAPP="905393002407";
 // Codex filmi hazır olunca: "video/koru-film.mp4"
 window.FILM="video/koru-film.mp4";
 // Dönen film kutuları: video/<d>-k.mp4 sessiz döngü, video/<d>.mp4 sesli tam film, video/<d>.jpg kapak
 window.FILMLER=[{d:"v0",tam:"video/koru-film.mp4",ad:"Koru Elitpark filmi"},{d:"v2",ad:"Site ve örnek daire"},{d:"v1",ad:"Koru'yu birlikte gezelim"},{d:"v3",ad:"Koru'da yaşam",not:"Bu film temsili sahneler içerir."},{d:"v4",ad:"Örnek dairede akşam"},{d:"v5",ad:"Elitpark ayrıntıları"}];
 // Codex'in temsili renkli planları (sayfa numarası): hazır olanlar yazılır, örnek [3,4,5,6,7,8,9]
-window.TEMSILI=[3,4,5,6,7,8,9];
+// 4 çıkarıldı: temsili çizimde 3 numaralı oda salona açık görünüyor, 3+1 plana uymuyor. Düzelince geri eklenir.
+window.TEMSILI=[3,5,6,7,8,9];
 // Gerçek fotoğraflar: her seçki yalnızca adındaki daireye ya da alana aittir (img/foto/<ad>/<no>.webp)
 window.FOTO={"B1-4":[["Antre",["5841","5843","5845"]],["Salon",["5067","5063","5066","5071"]],["Yemek alanı",["5074","5075"]],["Mutfak",["5087","5083","5085","5851"]],["Ana balkon",["5092","5090","5088"]],["Çocuk odası",["5097","5100"]],["Banyo",["5106","5107","5110"]],["Misafir tuvaleti",["5103"]],["Yatak odası",["5114","5116","5122"]],["Giyinme alanı",["5826","5827"]],["Ebeveyn banyosu",["5828","5112"]],["Yatak odası balkonu",["5119","5117"]],["Çamaşır dolabı",["5855"]]],
 "B1-9":[["Şehir manzarası",["7638","5966","5964","7637"]],["Salon",["7632","7633","7634"]],["Yemek alanı",["7636"]],["Mutfak",["7642","7644","7643"]],["Ana balkon",["7641","7640"]],["Antre",["7646","7647"]],["Oda",["7651"]],["İkinci oda",["7655"]],["Banyo",["7652","7654"]],["Misafir tuvaleti",["7648"]],["Yatak odası",["7656","7657"]],["Giyinme alanı",["7659"]],["Ebeveyn banyosu",["7660"]],["Yatak odası balkonu",["7658"]],["Çamaşır dolabı",["7649","7650"]]],
