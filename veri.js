@@ -4,6 +4,8 @@ window.SATILAN=[];
 window.WHATSAPP="905393002407";
 // Codex filmi hazır olunca: "video/koru-film.mp4"
 window.FILM="video/koru-film.mp4";
+// Dönen film kutuları: video/<d>-k.mp4 sessiz döngü, video/<d>.mp4 sesli tam film, video/<d>.jpg kapak
+window.FILMLER=[{d:"v0",tam:"video/koru-film.mp4",ad:"Koru Elitpark filmi"},{d:"v2",ad:"Site ve örnek daire"},{d:"v1",ad:"Koru'yu birlikte gezelim"},{d:"v3",ad:"Koru'da yaşam",not:"Bu film temsili sahneler içerir."},{d:"v4",ad:"Örnek dairede akşam"},{d:"v5",ad:"Elitpark ayrıntıları"}];
 // Codex'in temsili renkli planları (sayfa numarası): hazır olanlar yazılır, örnek [3,4,5,6,7,8,9]
 window.TEMSILI=[3,4,5,6,7,8,9];
 // Gerçek fotoğraflar: her seçki yalnızca adındaki daireye ya da alana aittir (img/foto/<ad>/<no>.webp)
