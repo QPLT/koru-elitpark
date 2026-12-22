@@ -6,8 +6,16 @@ window.WHATSAPP="905393002407";
 window.FILM="video/koru-film.mp4";
 // Codex'in temsili renkli planları (sayfa numarası): hazır olanlar yazılır, örnek [3,4,5,6,7,8,9]
 window.TEMSILI=[3,4,5,6,7,8,9];
+// Gerçek fotoğraflar: her seçki yalnızca adındaki daireye ya da alana aittir (img/foto/<ad>/<no>.webp)
+window.FOTO={"B1-4":[["Antre",["5841","5843","5845"]],["Salon",["5067","5063","5066","5071"]],["Yemek alanı",["5074","5075"]],["Mutfak",["5087","5083","5085","5851"]],["Ana balkon",["5092","5090","5088"]],["Çocuk odası",["5097","5100"]],["Banyo",["5106","5107","5110"]],["Misafir tuvaleti",["5103"]],["Yatak odası",["5114","5116","5122"]],["Giyinme alanı",["5826","5827"]],["Ebeveyn banyosu",["5828","5112"]],["Yatak odası balkonu",["5119","5117"]],["Çamaşır dolabı",["5855"]]],
+"B1-9":[["Şehir manzarası",["7638","5966","5964","7637"]],["Salon",["7632","7633","7634"]],["Yemek alanı",["7636"]],["Mutfak",["7642","7644","7643"]],["Ana balkon",["7641","7640"]],["Antre",["7646","7647"]],["Oda",["7651"]],["İkinci oda",["7655"]],["Banyo",["7652","7654"]],["Misafir tuvaleti",["7648"]],["Yatak odası",["7656","7657"]],["Giyinme alanı",["7659"]],["Ebeveyn banyosu",["7660"]],["Yatak odası balkonu",["7658"]],["Çamaşır dolabı",["7649","7650"]]],
+"A2-5":[["Salon",["7238","7237","7239"]],["Yemek alanı",["7240"]],["Mutfak",["7229","7227","7231"]],["Ana balkon",["7236","7235"]],["Orman manzaralı balkon",["7252","7251"]],["Antre",["7241","7225"]],["Oda",["7244"]],["Yatak odası",["7249","7253"]],["Banyo",["7248"]],["Misafir tuvaleti",["7243"]],["Ebeveyn banyosu",["7258"]],["Giyinme alanı",["7255"]],["Çamaşır dolabı",["7245"]]],
+"A2-6":[["Salon",["7271","7272","7273"]],["Yemek alanı",["7274"]],["Mutfak",["7260","7259","7263"]],["Ana balkon",["7267","7269"]],["Site içine bakan balkon",["7284","7283"]],["Antre",["7270"]],["Oda",["7277"]],["Yatak odası",["7281","7285"]],["Banyo",["7280"]],["Misafir tuvaleti",["7275"]],["Ebeveyn banyosu",["7286"]],["Giyinme alanı",["7289"]],["Çamaşır dolabı",["7276"]]],
+"Havuz":[["Kapalı havuz",["5978","5977","6008"]],["Dinlenme alanı",["5979"]],["Soyunma odası",["5983","5982"]],["Duşlar",["5986"]],["Su dolu hâli, temsili",["temsili"],"Temsili 3D görselleştirme · su ve flamingo dijital olarak eklendi"]],
+"Site":[["Çocuk parkı",["0386","0385","1019"]],["Bahçe",["0387","1018"]],["Kafeterya",["0389","0390","0391"]],["Gece",["6009"]]]};
 window.ORNEK={"B1-4":"3+1 örnek daire"};
 // Kullanıcının teyit ettiği balkon yönleri
+// A2: tek numara orman, çift numara site içi (fotoğraf 7252 ve 7283)
 window.BALKON={A1:"şehir yönünde",B1:"şehir yönünde",C2:"hemen bitişikteki Kent Ormanı yönünde"};
 window.DAIRE={"A1-1":{"kat":1,"satista":false,"tip":"3+1"},
 "A1-2":{"kat":1,"satista":false,"tip":"3+1"},
