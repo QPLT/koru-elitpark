@@ -1,0 +1,27 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" font-family="Arial" font-weight="bold">
+<defs>
+ <pattern id="trees" width="42" height="47" patternUnits="userSpaceOnUse" patternTransform="rotate(22)"><rect width="42" height="47" fill="#204d42"/><circle cx="9" cy="13" r="14" fill="#29604f"/><circle cx="30" cy="34" r="16" fill="#245548"/><circle cx="26" cy="31" r="10" fill="#356956"/></pattern>
+ <pattern id="city" width="82" height="90" patternUnits="userSpaceOnUse" patternTransform="rotate(37)"><rect width="82" height="90" fill="#d0cdc1"/><path fill="#b1afa8" d="M9 8h23v28H9z M41 8h28v28H41z M9 42h60v32H9z"/><path d="M75 0V90M0 82H82" stroke="#f8f6ee" stroke-width="7"/></pattern>
+</defs>
+<rect width="800" height="600" fill="url(#city)"/>
+<path d="M0 90L165 96L220 61 330 178 365 253 326 355 420 395 471 494 545 555 512 600H0Z" fill="url(#trees)"/>
+<path d="M0 104Q95 170 187 150T324 236L305 319Q284 393 170 416T30 525M181 155Q187 330 56 340L0 395M370 383Q230 500 182 600" fill="none" stroke="#89a58b" stroke-width="5"/>
+<path d="M332 218L420 257 378 376 305 333Z" fill="#a2b48b"/>
+<g stroke-linecap="round" fill="none">
+<path d="M59 -24L222 80 377 214 558 356 840 555" stroke="#a39e92" stroke-width="38"/>
+<path d="M59 -24L222 80 377 214 558 356 840 555" stroke="#fbfaf1" stroke-width="32"/>
+<path d="M655 -20L801 568" stroke="#c19951" stroke-width="47"/>
+<path d="M655 -20L801 568" stroke="#f9e5ac" stroke-width="39"/>
+<path d="M655 -20L801 568" stroke="#c19951" stroke-width="2"/>
+<path d="M329 222L299 337 378 383 432 260" stroke="#f6f1df" stroke-width="10"/>
+</g>
+<g fill="#10253b" font-size="19"><text transform="translate(198 66) rotate(41)">Dumlupınar Blv.</text><text transform="translate(445 276) rotate(38)">Dumlupınar Blv.</text><text transform="translate(666 42) rotate(76)">Kütahya Çevre Yolu · D650</text></g>
+<g fill="#10253b" stroke="#e9cd8f" stroke-width="1.8">
+<path d="M336 229L363 235 352 289 325 283Z M323 285L350 291 342 321 314 314Z M384 248L410 263 381 310 356 295Z M354 299L380 314 349 363 323 347Z"/></g>
+<path d="M369 295L439 202H577" fill="none" stroke="#14283f" stroke-width="4"/>
+<rect x="407" y="147" width="228" height="59" rx="7" fill="#08192e"/><text x="521" y="184" font-size="26" fill="#f6db9f" text-anchor="middle">Koru Elitpark</text>
+<circle cx="369" cy="295" r="15" fill="#d9aa58" stroke="white" stroke-width="4"/><circle cx="369" cy="295" r="5" fill="#0e1b2b"/>
+<rect x="39" y="230" width="229" height="60" rx="9" fill="#143f37"/><text x="154" y="269" font-size="28" fill="#fff5dc" text-anchor="middle">Kent Ormanı</text>
+<rect x="393" y="65" width="218" height="41" rx="6" fill="#fffaf0"/><text x="502" y="92" fill="#203346" text-anchor="middle" font-size="20">Yunus Emre Mah.</text>
+<rect x="20" y="532" width="468" height="49" rx="8" fill="#0c2130"/><text x="40" y="563" fill="white" font-size="17">Şematik gösterim   /   İşaret siteyi gösterir.</text>
+</svg>
