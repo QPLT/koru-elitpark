@@ -1,6 +1,9 @@
 // Koru Elitpark daire verisi. Fiyat bilerek yazılmadı; fiyat WhatsApp üzerinden verilir.
-// Satılan daireleri buraya yazın. Örnek: ["B1-3","D-10"]
-window.SATILAN=["A1-1","A1-2","A1-3","A1-4","A1-5","A1-6","A1-7","A1-8","A1-9","A1-10"];
+// Fiyat listesinde boş olan daireler ("satista":false) kendiliğinden "Satıldı" görünür (kullanıcı, 23.12.2026).
+// Bundan sonra satılanları buraya ekleyin. Örnek: ["B1-3","D-10"]
+window.SATILAN=["D-6"];
+// Kaporası alınanlar: satışta görünmez, "Kaporası alındı" yazar.
+window.KAPORA=["B1-4"];
 window.WHATSAPP="905393002407";
 // Codex filmi hazır olunca: "video/koru-film.mp4"
 window.FILM="video/koru-film.mp4";
