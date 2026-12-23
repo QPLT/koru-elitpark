@@ -10,7 +10,7 @@ window.WHATSAPP="905393002407";
 // Codex filmi hazır olunca: "video/koru-film.mp4"
 window.FILM="video/koru-film.mp4";
 // Dönen film kutuları: video/<d>-k.mp4 sessiz döngü, video/<d>.mp4 sesli tam film, video/<d>.jpg kapak
-window.FILMLER=[{d:"v0",tam:"video/koru-film.mp4",ad:"Koru Elitpark filmi"},{d:"v2",ad:"Site ve örnek daire"},{d:"v1",ad:"Koru'yu birlikte gezelim"},{d:"v3",ad:"Koru'da yaşam",not:"Bu film temsili sahneler içerir."},{d:"v4",ad:"Örnek dairede akşam"},{d:"v5",ad:"Elitpark ayrıntıları"}];
+window.FILMLER=[{d:"v0",tam:"video/koru-film.mp4",ad:"Koru Elitpark filmi"},{d:"v2",ad:"Site ve örnek daire"},{d:"v1",ad:"Koru'yu birlikte gezelim"},{d:"v6",ad:"Altın örtü kalkıyor",not:"Helikopter ve örtü sahnesi temsilidir."},{d:"v3",ad:"Koru'da yaşam",not:"Bu film temsili sahneler içerir."},{d:"v4",ad:"Örnek dairede akşam"}];
 // Codex'in temsili renkli planları (sayfa numarası): hazır olanlar yazılır, örnek [3,4,5,6,7,8,9]
 // 4 çıkarıldı: temsili çizimde 3 numaralı oda salona açık görünüyor, 3+1 plana uymuyor. Düzelince geri eklenir.
 window.TEMSILI=[3,5,6,7,8,9];
@@ -95,3 +95,11 @@ window.DAIRE={"A1-1":{"kat":1,"satista":false,"tip":"3+1"},
 "D-8":{"kat":4,"satista":false,"tip":"3+1"},
 "D-9":{"kat":5,"satista":false},
 "D-10":{"kat":5,"satista":true,"net":238.32,"brut":258.77,"depo":21.04,"genelBrut":342.76,"tip":"Dubleks","katNet":[123.83,114.49],"katBrut":[133.56,125.21]}};
+
+// Fotoğrafı olan boş dairelerin gerçek donanımı (tezgâh, tezgâh arası, ocak rengi, mutfak duvar paneli)
+window.IC={"A2-5":{bos:true,tezgah:"#6f6f6f",arka:"#858583",ocak:"#f0f0ec",panel:false},"A2-6":{bos:true,tezgah:"#d6d1c7",arka:"#999589",ocak:"#f0f0ec",panel:false},"B1-9":{bos:true,tezgah:"#8f8d88",arka:"#8f8d88",ocak:"#f0f0ec"}};
+
+// Kaynak: kullanıcının 23.12.2026'da ilettiği ilan açıklaması. Bütün daireler için geçerli.
+window.DONANIM=[["Mutfak",["Siemens ankastre set: ocak, fırın, mikrodalga ve bulaşık makinesi","Teka granit evye ve davlumbaz","Grado Quartz çizilmez tezgâh","Kiler dolabı ve kahve köşesi"]],["Banyo ve giyinme",["VitrA asma klozet ve lavabo","Ebeveyn banyosu","LED aydınlatmalı, dolaplı giyinme odası"]],["Isıtma ve cam",["Balkonlar dâhil yerden ısıtma","ECA Proteus Premix 28 kW kombi","Şişecam üçlü Sinerji ısıcam","Isı kesicili sürme balkon kapıları"]],["Balkonlar",["Büyük balkonda motorlu, kumandalı giyotin cam","Küçük balkonda katlanır cam"]],["Duvar, tavan ve ışık",["Çelik sıva duvar ve asma tavan","Duvar kâğıdı uygulaması","LED ve spot aydınlatma","Salonda sıva altı alüminyum aydınlatma"]],["Kapı ve akıllı ev",["Portal masif NG seramik daire kapısı","Multitek akıllı ev: kapıda alarm, doğal gaz sensörü, çevre kameralarını izleme","Doğal gaz, su ve elektriğe uzaktan müdahale"]]];
+
+window.TUR = { G: [0, 7], KARE: 169 };
