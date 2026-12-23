@@ -70,3 +70,25 @@ body{grid-template:auto minmax(0,1fr)/minmax(0,1fr) 280px}header{padding:3px 14p
 .ng::after{content:"";position:absolute;left:4%;right:4%;bottom:-30px;height:22px;border-radius:50%;background:radial-gradient(closest-side,var(--n1),#0000);opacity:.5}
 .nc{position:absolute;inset:0;z-index:2;border-radius:20px;pointer-events:none;background:linear-gradient(118deg,#ffffff30 0,#ffffff0d 17%,#fff0 30%);box-shadow:inset 0 1px 0 #ffffff80,inset 0 -1px 0 #ffffff26}
 .nk button{background:none}
+@media(min-width:1181px){#sahne #alt{left:14px;right:14px;gap:6px}#sahne #alt .d{padding:0 clamp(8px,.72vw,15px);font-size:clamp(12.5px,.94vw,15px);min-height:44px;white-space:nowrap}#sahne #alt .cubuk{padding:0 10px;gap:8px;min-height:44px;font-size:clamp(12.5px,.94vw,15px)}#sahne #alt .cubuk input{width:clamp(56px,5vw,112px)}#sahne #alt #gg{min-width:66px}}
+@media(min-width:1181px) and (max-width:1560px){#sahne #alt #gg{display:none}#sahne #alt .d{padding:0 8px;font-size:12.5px}#sahne #alt select.d{max-width:104px}}
+@media(min-width:1181px) and (max-width:1340px){#sahne #alt{gap:4px;left:8px;right:8px}#sahne #alt .d{padding:0 6px;font-size:12px}#sahne #alt .cubuk{gap:5px;padding:0 7px}#sahne #alt .cubuk input{width:46px}#sahne #alt .cubuk output{min-width:36px;font-size:12px}}
+#masa .ib .d{white-space:nowrap}#masa .ib #ucE{position:static;align-self:center;font-size:11px;padding:4px 8px;white-space:nowrap}
+
+/* 23.12.2026 sadeleştirme: tek büyük kart, dört küçük kart; büyük filmler; dokunulan dış çekimler */
+@media(min-width:861px){#acilis .gzk{grid-template:1fr 1fr/2fr 1fr 1fr}#acilis .gzk button:first-child{grid-column:auto;grid-row:span 2;grid-template-rows:1fr auto auto}#acilis .gzk button:first-child img{aspect-ratio:auto;height:0;min-height:100%}#acilis .gzk button:first-child b{font-size:24px;padding:4px 18px 0}#acilis .gzk button:first-child span{font-size:14.5px;padding:0 18px;min-height:0}#acilis .gzk button:not(:first-child) span{min-height:0}
+#acilis .fs{--g:clamp(180px,min(19vw,29svh),300px);height:calc(var(--g)*2.2)!important}}
+.gh button{padding:0;text-align:left;display:block;min-width:0}.gh button img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px;display:block;border:1px solid #58b4ff66;transition:border-color .25s,box-shadow .25s}.gh button:nth-child(odd) img{border-color:#ffc65c66}.gh button:is(:hover,:focus-visible) img{border-color:var(--b);box-shadow:0 0 22px #d6ae6066}.gh button span{display:block;padding-top:8px;font-size:13px;line-height:1.4;color:var(--s)}
+.mz{background:var(--k)!important}
+@media(max-width:860px){.gh button span{font-size:12px}}
+
+/* altın ışık: lacivert zemin tek parça, ışık içeriğin arkasında akar */
+#acilis{background:linear-gradient(#071022,#0a1730 30%,#071022 62%,#0a1730)}#acilis #isik{position:sticky;top:0;display:block;width:100%;height:100dvh;margin-bottom:-100dvh;z-index:0;pointer-events:none}#acilis>section{z-index:1}#acilis>section:not(.t1){background:none!important;border:0}
+.qi{display:block;width:clamp(84px,8vw,116px);height:auto;margin:0 auto clamp(26px,5svh,52px)}#acilis .sn .qi{margin-bottom:10px}#acilis .gz{padding-top:clamp(56px,9svh,96px)}#acilis .sn{padding-bottom:clamp(72px,14svh,140px)}
+#acilis :is(.gzk button,.dg2 article){background:#0c1b38f2;-webkit-backdrop-filter:none;backdrop-filter:none}#acilis :is(.gb,.fa,.sn) :is(h2,p,b),#acilis .gg h3,#acilis figcaption,.gh button span{text-shadow:0 0 14px #071022,0 0 4px #071022}
+/* 3B site penceresi: üstte marka çubuğu */
+#mk[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}.mku{display:flex;align-items:center;gap:18px;padding:7px 20px;background:var(--k);border-bottom:1px solid var(--cz)}.mku img{height:46px;width:auto;border-radius:0}.mku b{font:700 19px Pagella,Georgia,serif;padding-left:18px;border-left:1px solid var(--cz)}#mk .mku #mkK{position:static;margin-left:auto;min-height:44px;font-size:14px}
+@media(max-width:860px){.mku{padding:4px 10px;gap:10px}.mku img{height:38px}.mku b{font-size:15.5px;padding-left:10px}#mk .mku #mkK{padding:0 12px;font-size:12.5px}}
+@media(max-height:520px){.mku{padding:2px 12px}.mku img{height:32px}}
+@media(min-width:861px){#acilis{--bos:clamp(60px,10.5svh,112px)}}
+#acilis>section:not(.t1) *{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}#acilis :is(.hzk figcaption,.gh button span){color:#dbe0e9}#acilis .sn{padding-top:clamp(90px,15svh,150px)}

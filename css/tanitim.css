@@ -89,3 +89,11 @@
 @media(prefers-reduced-transparency:reduce){.gzk button,.k3i,.bl button,.yer button,.kat button,#sahne *,#gez *{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}:root{--cam:#0f2142;--camk:#071022}}
 /* film halkası: kart ile ad arasında pay, yanlar yakın */
 #halka{--r:calc(var(--g)*1.5)!important}.fs{height:calc(var(--g)*2.42)!important}
+
+/* açılış: drone süzülüşü */
+#ucus{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;pointer-events:none}
+#ucE{position:absolute;right:var(--kn);top:92px;z-index:3;font-size:12px;padding:5px 10px;border-radius:6px;background:var(--cam);opacity:0;transition:opacity .4s;pointer-events:none}.t1 #ucE{opacity:1}
+[data-s=ucus] :is(.nk,#nalt,#toz){opacity:0!important;pointer-events:none}.t1 :is(#tAd,#tAlt){text-shadow:0 1px 2px #071022cc,0 2px 18px #071022e6,0 0 44px #071022b3}.t1 #tAlt{color:#fff}
+.t1 .tb{background:#0b1a36f2}.t1 .tb button{color:#fff}.t1 #ucE{background:#0b1a36d9;color:#fff}
+.gzk button[data-oyna]{position:relative}.gzk [data-oyna] video{position:absolute;left:0;top:0;width:100%;aspect-ratio:16/10;object-fit:cover}
+@media(max-width:860px){#ucE{top:72px;right:16px}}
