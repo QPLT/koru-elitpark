@@ -32,7 +32,8 @@
 #gKat{opacity:0;transition:opacity .6s}
 #gKat.a0{opacity:1}
 #gKat .gb{position:absolute;inset:-6%;width:112%;height:112%;object-fit:cover;filter:blur(26px)}
-#gKat .ks{position:absolute;top:0;left:calc(50cqw - var(--c));height:100cqh;aspect-ratio:4/5}
+/* geniş kare her zaman sahneyi doldurur: --g geniş karenin sola taşması */
+#gKat .ks{--h:max(100cqh,66.7cqw);--w:calc(var(--h)*.8);--k:calc(var(--g)*var(--w)*-1);position:absolute;top:calc((100cqh - var(--h))/2);left:clamp(100cqw - var(--w)*1.8755 + var(--k),50cqw - var(--c),var(--k));height:var(--h);aspect-ratio:4/5}
 #gKat .gz,#gKat .gu,#gKat .onde{position:absolute;inset:0;width:100%;height:100%}
 #gKat .gz,#gKat .gu{-webkit-mask:linear-gradient(90deg,#0000,#000 9%,#000 91%,#0000);mask:linear-gradient(90deg,#0000,#000 9%,#000 91%,#0000)}
 #gKat .gu{transition:opacity .45s .15s}
@@ -101,7 +102,7 @@
 @media(prefers-reduced-motion:reduce){#gez img,#gFoto img,#gSite.ken{animation:none!important}#gKat .kt{transition:none}}
 #gor.kilit{overflow:hidden}
 #gKat .kd.y0{translate:calc(-100% - 6px) -50%}#gKat .kd.y1{translate:6px -50%}
-#gKat .gz{-webkit-mask:linear-gradient(90deg,#0000,#000 9%,#000 91%,#0000),linear-gradient(#0000 28%,#000 42%);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#0000,#000 9%,#000 91%,#0000),linear-gradient(#0000 28%,#000 42%);mask-composite:intersect}#gKat .gw{-webkit-mask:linear-gradient(90deg,#0000,#000 4%,#000 96%,#0000);mask:linear-gradient(90deg,#0000,#000 4%,#000 96%,#0000)}
+#gKat .gz{-webkit-mask:linear-gradient(90deg,#0000,#000 9%,#000 91%,#0000),linear-gradient(#0000 28%,#000 42%);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#0000,#000 9%,#000 91%,#0000),linear-gradient(#0000 28%,#000 42%);mask-composite:intersect}#gKat .gw{}
 @media(max-width:860px){#sahne[data-g=blok]:has(#gor:not(.yok)) #temsil{top:8px;bottom:auto}}
 /* dokunma payı ve okunur yazı (telefon), basınca küçük tepki */
 @media(max-width:860px){.kd{padding:3px 9px;min-height:44px;align-content:center;font-size:12px}.kd b{font-size:13px}#gSite .etiket small{font-size:12px}#gAci button{min-height:44px}.bd .d,.tk{min-height:44px}#ilk>span{font-size:12px}}
